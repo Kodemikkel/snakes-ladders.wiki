@@ -9,6 +9,7 @@ The examples are exactly that, _examples_, and are in no way functional files. *
 
 * Use comments to make your code easier to read for others, keep them short, but descriptive
 * All comments should be positioned to the leftmost position, with exactly one space after '//'
+* All comments should have one blank line above. It should not be positioned right under some code
 * All names should be camelCase
 * One tab should be exactly four spaces
 * If methods need default values, set these in .h, not .cpp
